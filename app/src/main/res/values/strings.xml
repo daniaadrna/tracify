@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Tracify</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_up2">Sign Up</string>
+    <string name="already_an_user_login">Already an user? Login</string>
+    <string name="menu">menu</string>
+    <string name="welcome">Welcome to Tracify</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

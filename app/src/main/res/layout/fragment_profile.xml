@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:animateLayoutChanges="true"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical"
+        tools:context=".profileActivity">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_end="391dp" />
+
+        <!-- Content -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="60dp"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/changeImg"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginBottom="20dp"
+                    android:src="@drawable/changeimg"
+                    android:contentDescription="Profile Image"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_gravity="center"/>
+
+                <EditText
+                    android:id="@+id/profile_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="40dp"
+                    android:background="@drawable/blue_border"
+                    android:drawableLeft="@drawable/baseline_email_24"
+                    android:drawablePadding="8dp"
+                    android:hint="Email"
+                    android:padding="8dp"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:textColor="@color/grey" />
+                <!-- android:enables is false as email is already registered -->
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp">
+
+                    <EditText
+                        android:id="@+id/profile_username"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_toStartOf="@id/username_edit_icon"
+                        android:layout_alignParentStart="true"
+                        android:enabled="false"
+                        android:background="@drawable/blue_border"
+                        android:drawableLeft="@drawable/baseline_person_pin_24"
+                        android:drawablePadding="8dp"
+                        android:hint="@string/username"
+                        android:inputType="text"
+                        android:padding="8dp"
+                        android:textColor="@color/grey"
+                        android:text="" />
+
+                    <ImageView
+                        android:id="@+id/username_edit_icon"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/baseline_edit_24"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="10dp"
+                        android:contentDescription="Edit username" />
+                </RelativeLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical">
+
+                    <EditText
+                        android:id="@+id/current_password_input"
+                        android:layout_width="320dp"
+                        android:layout_height="50dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/blue_border"
+                        android:drawableLeft="@drawable/baseline_lock_24"
+                        android:drawablePadding="8dp"
+                        android:hint="Enter Current Password"
+                        android:inputType="textPassword"
+                        android:padding="8dp"
+                        android:textColor="@color/grey"
+                        android:visibility="gone" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp">
+
+                        <EditText
+                            android:id="@+id/profile_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_toStartOf="@id/password_edit_icon"
+                            android:layout_toLeftOf="@id/password_edit_icon"
+                            android:layout_alignParentStart="true"
+                            android:enabled="false"
+                            android:background="@drawable/blue_border"
+                            android:drawableLeft="@drawable/baseline_lock_24"
+                            android:drawablePadding="8dp"
+                            android:hint="New Password"
+                            android:inputType="textPassword"
+                            android:padding="8dp"
+                            android:textColor="@color/grey"
+                            android:text="" />
+
+                        <!-- Toggle Password Visibility Icon -->
+                        <ImageView
+                            android:id="@+id/password_eye_icon"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginEnd="48dp"
+                            android:layout_centerVertical="true"
+                            android:src="@drawable/baseline_remove_red_eye_24"
+                            android:contentDescription="Toggle password visibility"
+                            android:visibility="visible" />
+
+                        <!-- Edit/Done Icon -->
+                        <ImageView
+                            android:id="@+id/password_edit_icon"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:src="@drawable/baseline_edit_24"
+                            android:contentDescription="Edit password" />
+                    </RelativeLayout>
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/delete_account_button"
+                    android:layout_width="250dp"
+                    android:layout_height="60dp"
+                    android:text="Delete Account"
+                    android:fontFamily="@font/caprasimo"
+                    android:textSize="18sp"
+                    app:cornerRadius="20dp"
+                    android:textColor="@android:color/white"
+                    android:layout_marginTop="10dp" />
+
+                <ProgressBar
+                    android:layout_width="35dp"
+                    android:layout_height="wrap_content"
+                    android:indeterminateTint="@color/blue1"
+                    android:layout_gravity="center"
+                    android:id="@+id/profile_progress_bar"/>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title="Home"
+            android:icon="@drawable/baseline_home_24"/>
+
+        <item
+            android:id="@+id/nav_mycircle"
+            android:title="My Circle"
+            android:icon="@drawable/baseline_diversity_1_24"/>
+
+        <item
+            android:id="@+id/nav_friend"
+            android:title="Friend Request"
+            android:icon="@drawable/baseline_person_add_24"/>
+
+        <item
+            android:id="@+id/nav_profile"
+            android:title="My Profile"
+            android:icon="@drawable/baseline_account_circle_24"/>
+    </group>
+
+        <item
+            android:title="System">
+            <menu>
+                <item
+                    android:id="@+id/nav_about"
+                    android:title="About"
+                    android:icon="@drawable/baseline_info_outline_24"/>
+
+                <item
+                    android:id="@+id/nav_logout"
+                    android:title="Logout"
+                    android:icon="@drawable/baseline_logout_24"/>
+            </menu>
+        </item>
+</menu>
